@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.63.2](https://github.com/scenario-labs/skills/compare/skills-v0.63.1...skills-v0.63.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **scenario-workflow-authoring:** stop listing CEL replace as available ([#503](https://github.com/scenario-labs/skills/issues/503)) ([95bfe9a](https://github.com/scenario-labs/skills/commit/95bfe9addf44a0b9dfc53d6fafe4fb58da465298))
+* **scenario-workflow-authoring:** teach unpublish via workflow_update ([#504](https://github.com/scenario-labs/skills/issues/504)) ([8818471](https://github.com/scenario-labs/skills/commit/88184716fa247c33bf243f97bdef820f68a4b928))
+* **scenario:** add ChatGPT app setup and workspace admin block ([#496](https://github.com/scenario-labs/skills/issues/496)) ([65cdc36](https://github.com/scenario-labs/skills/commit/65cdc363ac004173c644c0758265946c1fcdef22))
+
 ## [0.63.1](https://github.com/scenario-labs/skills/compare/skills-v0.63.0...skills-v0.63.1) (2026-12-06)
 
 
