@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.65.0](https://github.com/scenario-labs/skills/compare/skills-v0.64.0...skills-v0.65.0) (2026-12-20)
+
+
+### Features
+
+* **scenario-video-to-motion:** teach text-to-motion members ([#563](https://github.com/scenario-labs/skills/issues/563)) ([700e075](https://github.com/scenario-labs/skills/commit/700e07502ab57a7992c7e7ca52f78135d51c2d32))
+
+
+### Bug Fixes
+
+* **scenario-video-to-motion:** clarify Cartwheel character inputs ([700e075](https://github.com/scenario-labs/skills/commit/700e07502ab57a7992c7e7ca52f78135d51c2d32))
+
 ## [0.64.0](https://github.com/scenario-labs/skills/compare/skills-v0.63.2...skills-v0.64.0) (2026-12-14)
 
 
